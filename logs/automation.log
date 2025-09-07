@@ -1,0 +1,14 @@
+[2025-08-09 22:06:45] INFO  Log - Browser launched successfully: Chrome
+[2025-08-09 22:06:46] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+[2025-08-09 22:06:46] INFO  Log - User is on the tariefdeal login page
+[2025-08-09 22:06:47] INFO  Log - User entered textejagruti
+[2025-08-09 22:06:48] INFO  Log - User entered textAdmin@123
+[2025-08-09 22:06:48] INFO  Log - User click on buttonlogin_page>>login_btn
+[2025-08-09 22:06:50] INFO  Log - User see welcome messageWelcome to eJagruti!!!
+[2025-08-10 08:54:06] INFO  Log - Browser launched successfully: Chrome
+[2025-08-10 08:54:08] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+[2025-08-10 08:54:08] INFO  Log - User is on the tariefdeal login page
+[2025-08-10 08:54:09] INFO  Log - User entered textejagruti
+[2025-08-10 08:54:09] INFO  Log - User entered textAdmin@123
+[2025-08-10 08:54:09] INFO  Log - User click on buttonlogin_page>>login_btn
+[2025-08-10 08:54:24] INFO  Log - User see welcome messageWelcome to eJagruti!!!

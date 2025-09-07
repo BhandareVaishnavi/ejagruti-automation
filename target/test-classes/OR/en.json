@@ -1,0 +1,89 @@
+{
+  "login_page": {
+    "username": "//input[@id='username']",
+    "password": "//input[@id='password']",
+    "login_btn": "//button[@onclick='login()' and text()='Login']",
+    "welcome_message": "//p[marquee[text()='Welcome to eJagruti!!!']]",
+	"invalid_message": "//p[@id='tokenDisplay' and contains(.,'Invalid Username or password.')]",
+    "empty_message": "//p[@id='tokenDisplay' and text()='Please enter valid username or password!!!']"
+  },
+    "calculator_page": {
+      "task_menu": "//span[@class='l-btn-text' and text()='Task']",
+      "calculator_link": "//a[@href='task9' and text()='Interest Rate Calculator']", 
+      "calculator_heading": "//strong[@class='subheading']", 
+      "loan_amount": "//input[@name='txtLoanAmount']", 
+      "interest_rate": "//input[@name='txtInterestRate']",  
+      "loan_period":  "//input[@name='txtPeriod']",  
+      "calculate_btn": "//input[@value='Calculate']",
+      "processing_message": "//div[@id='msg' and @name='msg']/b[text='Processing...']",
+      "interest_amount": "//input[@name='resultint']",
+      "total_amount": "//input[@name='resulttot']"
+    },
+	  "businessplan_page": {
+	    "task_menu": "//span[@class='l-btn-text' and text()='Task']",
+	    "businessplan_link": "//a[@href='task6' and text()='Business Plan']",
+	    //"businessplan_heading": "//td[text()='Business Plan']",
+
+	    "revenue_fields": {
+	      "apr": "//input[@id='ActAprRevenue']",
+	      "may": "//input[@id='ActMayRevenue']",
+	      "jun": "//input[@id='ActJunRevenue']",
+	      "jul": "//input[@id='ActJulRevenue']",
+	      "aug": "//input[@id='ActAugRevenue']",
+	      "sep": "//input[@id='ActSepRevenue']",
+	      "oct": "//input[@id='ActOctRevenue']",
+	      "nov": "//input[@id='ActNovRevenue']",
+	      "dec": "//input[@id='ActDecRevenue']",
+	      "jan": "//input[@id='ActJanRevenue']",
+	      "feb": "//input[@id='ActFebRevenue']",
+	      "mar": "//input[@id='ActMarRevenue']"
+	    },
+
+	    "expected_revenue": {
+	      "apr": "//input[@id='ExpAprRevenue']",
+	      "may": "//input[@id='ExpMayRevenue']",
+	      "jun": "//input[@id='ExpJunRevenue']",
+	      "jul": "//input[@id='ExpJulRevenue']",
+	      "aug": "//input[@id='ExpAugRevenue']",
+	      "sep": "//input[@id='ExpSepRevenue']",
+	      "oct": "//input[@id='ExpOctRevenue']",
+	      "nov": "//input[@id='ExpNovRevenue']",
+	      "dec": "//input[@id='ExpDecRevenue']",
+	      "jan": "//input[@id='ExpJanRevenue']",
+	      "feb": "//input[@id='ExpFebRevenue']",
+	      "mar": "//input[@id='ExpMarRevenue']"
+	    },
+
+	    "calculate_btn": "//input[@value='Calculate']",
+
+	    "quarter_revenue": {
+	      "q1": "//input[@id='ActQ1Revenue']",
+	      "q2": "//input[@id='ActQ2Revenue']",
+	      "q3": "//input[@id='ActQ3Revenue']",
+	      "q4": "//input[@id='ActQ4Revenue']"
+	    },
+
+	    "quarter_qoq": {
+	      "q1": "//input[@id='Q1QoQRevenue']",
+	      "q2": "//input[@id='Q2QoQRevenue']",
+	      "q3": "//input[@id='Q3QoQRevenue']",
+	      "q4": "//input[@id='Q4QoQRevenue']"
+	    },
+
+	    "month_mom": {
+	      "apr": "//input[@id='AprMoMRevenue']",
+	      "may": "//input[@id='MayMoMRevenue']",
+	      "jun": "//input[@id='JunMoMRevenue']",
+	      "jul": "//input[@id='JulMoMRevenue']",
+	      "aug": "//input[@id='AugMoMRevenue']",
+	      "sep": "//input[@id='SepMoMRevenue']",
+	      "oct": "//input[@id='OctMoMRevenue']",
+	      "nov": "//input[@id='NovMoMRevenue']",
+	      "dec": "//input[@id='DecMoMRevenue']",
+	      "jan": "//input[@id='JanMoMRevenue']",
+	      "feb": "//input[@id='FebMoMRevenue']",
+	      "mar": "//input[@id='MarMoMRevenue']"
+	    }
+	}
+}
+

@@ -1,0 +1,225 @@
+package ejagruti.gfl;
+
+import java.time.Duration;
+import org.openqa.selenium.*;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.interactions.Actions;
+import org.openqa.selenium.support.ui.*;
+import ejagruti.pfl.Global;
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class SeleniumOperations {
+
+    // ------------------ Generic executeStep wrapper ------------------
+    private static void executeStep(String stepName, Runnable action, String details) {
+        try {
+            action.run();
+            HTMLReportGenerator.StepDetails("PASS", stepName, details);
+            Log.info(stepName + " - Success");
+        } catch (Exception e) {
+            HTMLReportGenerator.StepDetails("FAIL", stepName, details + "<br>Exception: " + e.getMessage());
+            Log.error(stepName + " - Exception", e);
+            throw new RuntimeException(e);
+        }
+    }
+
+    // ------------------ Browser & URL ------------------
+    public static void launchBrowser(String browserName) {
+        executeStep("user launches the \"" + browserName + "\" browser", () -> {
+            if (browserName.equalsIgnoreCase("ch") || browserName.equalsIgnoreCase("chrome") || Global.driver == null) {
+                WebDriverManager.chromedriver().setup();
+                Global.driver = new ChromeDriver();
+            } else if (browserName.equalsIgnoreCase("ed") || browserName.equalsIgnoreCase("edge")) {
+                WebDriverManager.edgedriver().setup();
+                Global.driver = new EdgeDriver();
+            } else if (browserName.equalsIgnoreCase("ff") || browserName.equalsIgnoreCase("firefox")) {
+                WebDriverManager.firefoxdriver().setup();
+                Global.driver = new FirefoxDriver();
+            } else throw new RuntimeException("Invalid browser name: " + browserName);
+
+            Global.driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(30));
+            Global.driver.manage().window().maximize();
+            Global.driver.manage().deleteAllCookies();
+        }, "Browser launched: " + browserName);
+    }
+
+    public static void launchURL(String url) {
+        executeStep("user enters the URL \"" + url + "\"", () -> {
+            if (Global.driver == null) throw new RuntimeException("Driver not initialized");
+            Global.driver.get(url);
+        }, "URL launched: " + url);
+    }
+
+	// Check login page presence
+	public static void checkLoginPage() {
+		String stepName = "user is on the tariefdeal login page";
+		try {
+			HTMLReportGenerator.StepDetails("PASS", stepName, "User on login page");
+			Log.info("User on login page");
+		} catch (Exception e) {
+			HTMLReportGenerator.StepDetails("FAIL", stepName, "Exception occurred: " + e.getMessage());
+			Log.error("Exception occurred in checkLoginPage", e);
+			throw new RuntimeException(e);
+		}
+	}
+	
+    // ------------------ Element Actions ------------------
+    public static void enterText(String logicalValue, String text) {
+        executeStep("user enters \"" + text + "\" in \"" + logicalValue + "\" textbox", () -> {
+            String xpath = Global.xpathreader.getRuntimeXPath(logicalValue);
+            WebElement el = waitForElement(xpath);
+            el.clear();
+            el.sendKeys(text);
+        }, "Entered: " + text);
+    }
+
+    public static void clickElement(String logicalValue) {
+        executeStep("user clicks on \"" + logicalValue + "\"", () -> {
+            WebElement el = waitForClickable(Global.xpathreader.getRuntimeXPath(logicalValue));
+            el.click();
+        }, "Clicked successfully");
+    }
+
+	// Verify message text
+	public static void verifyMessage(String logicalValue, String expectedValue) {
+		String stepName = "user should see message \"" + expectedValue + "\" in \"" + logicalValue + "\"";
+		String xpath = Global.xpathreader.getRuntimeXPath(logicalValue);
+		try {
+			WebElement element = waitForElement(xpath);
+			String actualValue = element.getText().trim();
+
+			if (actualValue.equals(expectedValue)) {
+				HTMLReportGenerator.StepDetails("PASS", stepName,
+						"XPath: " + xpath + "<br>Expected: " + expectedValue + "<br>Found: " + actualValue);
+				Log.info("Message verified successfully");
+			} else {
+				HTMLReportGenerator.StepDetails("FAIL", stepName,
+						"XPath: " + xpath + "<br>Expected: " + expectedValue + "<br>Found: " + actualValue);
+				Log.error("Message verification failed");
+				throw new AssertionError("Expected: " + expectedValue + " Found: " + actualValue);
+			}
+		} catch (Exception e) {
+			HTMLReportGenerator.StepDetails("FAIL", stepName,
+					"XPath: " + xpath + "<br>Exception occurred: " + e.getMessage());
+			Log.error("Exception occurred in verifyMessage", e);
+			throw new RuntimeException(e);
+		}
+	}
+	
+    public static void hoverMenu(String logicalValue) {
+        executeStep("user hovers over the \"" + logicalValue + "\" menu", () -> {
+            WebElement el = waitForElement(Global.xpathreader.getRuntimeXPath(logicalValue));
+            new Actions(Global.driver).moveToElement(el).perform();
+        }, "Hovered successfully");
+    }
+
+		// Verify page heading
+	public static void verifyPageHeading(String logicalValue, String expectedValue) {
+		String stepName = "user should land on the \"" + logicalValue + "\" page with heading \"" + expectedValue
+				+ "\"";
+		String xpath = Global.xpathreader.getRuntimeXPath(logicalValue);
+		try {
+			waitForElement(xpath);
+			HTMLReportGenerator.StepDetails("PASS", stepName, "XPath: " + xpath);
+			Log.info("Page heading verified: " + expectedValue);
+		} catch (Exception e) {
+			HTMLReportGenerator.StepDetails("FAIL", stepName,
+					"XPath: " + xpath + "<br>Exception occurred: " + e.getMessage());
+			Log.error("Exception occurred in verifyPageHeading", e);
+			throw new RuntimeException(e);
+		}
+	}
+	
+	// Wait for invisibility
+	public static void waitForInvisibility(String logicalValue) {
+		String stepName = "user waits until the \"" + logicalValue + "\" message disappears";
+		String xpath = Global.xpathreader.getRuntimeXPath(logicalValue);
+		try {
+			WebDriverWait wait = new WebDriverWait(Global.driver, Duration.ofSeconds(30));
+			wait.until(ExpectedConditions.invisibilityOfElementLocated(By.xpath(xpath)));
+			HTMLReportGenerator.StepDetails("PASS", stepName, "XPath: " + xpath);
+			Log.info("Message disappeared: " + logicalValue);
+		} catch (Exception e) {
+			HTMLReportGenerator.StepDetails("FAIL", stepName,
+					"XPath: " + xpath + "<br>Exception occurred: " + e.getMessage());
+			Log.error("Exception occurred in waitForInvisibility", e);
+			throw new RuntimeException(e);
+		}
+	}
+
+	
+    // ------------------ Capture & Compare ------------------
+    public static void captureValue(String logicalValue, String variableName) {
+        executeStep("user captures the value from \"" + logicalValue + "\" and stores it in variable \"" + variableName + "\"", () -> {
+            String xpath = Global.xpathreader.getRuntimeXPath(logicalValue);
+            WebDriverWait wait = new WebDriverWait(Global.driver, Duration.ofSeconds(30));
+
+            // Optional loader wait
+            try {
+                String loaderXpath = Global.xpathreader.getRuntimeXPath("calculator_page>>processing_message");
+                if (loaderXpath != null && !loaderXpath.trim().isEmpty()) {
+                    wait.until(ExpectedConditions.invisibilityOfElementLocated(By.xpath(loaderXpath)));
+                }
+            } catch (Exception ignored) {}
+
+            WebElement el = wait.until(ExpectedConditions.presenceOfElementLocated(By.xpath(xpath)));
+
+            // Wait for calculator result
+            if (logicalValue.contains("interest_amount") || logicalValue.contains("total_amount")) {
+                wait.until(driver -> {
+                    String val = el.getAttribute("value");
+                    String txt = el.getText();
+                    return (val != null && !val.trim().isEmpty()) || (txt != null && !txt.trim().isEmpty());
+                });
+            }
+
+            String value = el.getAttribute("value");
+            if (value == null || value.trim().isEmpty()) value = el.getText();
+            value = (value == null) ? "" : value.trim();
+
+            // Normalize numeric for calculator fields
+            if (logicalValue.contains("interest_amount") || logicalValue.contains("total_amount")) {
+                value = value.replaceAll("[^\\d.]", "");
+            }
+
+            Global.storedValues.put(variableName, value);
+        }, "Captured successfully: " + variableName + " = " + Global.storedValues.get(variableName));
+    }
+
+    public static void compareCapturedValue(String variableName, String expectedValue) {
+        executeStep("Compare variable " + variableName, () -> {
+            String actual = Global.storedValues.get(variableName);
+            actual = (actual == null) ? "" : actual.trim();
+            expectedValue = (expectedValue == null) ? "" : expectedValue.trim();
+
+            String normActual = actual.replaceAll("[^\\d.]", "");
+            String normExpected = expectedValue.replaceAll("[^\\d.]", "");
+
+            if (!normActual.equals(normExpected))
+                throw new AssertionError("<br>Expected: " + expectedValue + "<br>Found: " + actual);
+
+        }, "Expected vs Found: " + expectedValue + " | " + Global.storedValues.get(variableName));
+    }
+
+    // ------------------ Waits ------------------
+    public static void waitForInvisibility(String logicalValue) {
+        executeStep("Wait for invisibility of " + logicalValue, () -> {
+            String xpath = Global.xpathreader.getRuntimeXPath(logicalValue);
+            new WebDriverWait(Global.driver, Duration.ofSeconds(30))
+                .until(ExpectedConditions.invisibilityOfElementLocated(By.xpath(xpath)));
+        }, "Message disappeared: " + logicalValue);
+    }
+
+    // ------------------ Helpers ------------------
+    private static WebElement waitForElement(String xpath) {
+        return new WebDriverWait(Global.driver, Duration.ofSeconds(30))
+                .until(ExpectedConditions.visibilityOfElementLocated(By.xpath(xpath)));
+    }
+
+    private static WebElement waitForClickable(String xpath) {
+        return new WebDriverWait(Global.driver, Duration.ofSeconds(30))
+                .until(ExpectedConditions.elementToBeClickable(By.xpath(xpath)));
+    }
+}

@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="ejagruti.pfl.TestRunner" time="107.671" tests="5" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Admin\.jenkins\workspace\ejagruti\target\test-classes;C:\Users\Admin\.jenkins\workspace\ejagruti\target\classes;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-java\4.32.0\selenium-java-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-api\4.32.0\selenium-api-4.32.0.jar;C:\Users\Admin\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.32.0\selenium-chrome-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.32.0\selenium-chromium-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-json\4.32.0\selenium-json-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.32.0\selenium-manager-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v134\4.32.0\selenium-devtools-v134-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v135\4.32.0\selenium-devtools-v135-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.32.0\selenium-devtools-v136-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.32.0\selenium-edge-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.32.0\selenium-firefox-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-http\4.32.0\selenium-http-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.32.0\selenium-ie-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.32.0\selenium-remote-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\Admin\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Admin\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Admin\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\Admin\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-api\1.49.0\opentelemetry-api-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-context\1.49.0\opentelemetry-context-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.49.0\opentelemetry-exporter-logging-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.49.0\opentelemetry-sdk-common-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.49.0\opentelemetry-sdk-extension-autoconfigure-spi-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.49.0\opentelemetry-sdk-extension-autoconfigure-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.49.0\opentelemetry-sdk-trace-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.49.0\opentelemetry-sdk-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.49.0\opentelemetry-sdk-metrics-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.49.0\opentelemetry-sdk-logs-1.49.0.jar;C:\Users\Admin\.m2\repository\net\bytebuddy\byte-buddy\1.17.5\byte-buddy-1.17.5.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-os\4.32.0\selenium-os-4.32.0.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.32.0\selenium-safari-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-support\4.32.0\selenium-support-4.32.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-java\7.23.0\cucumber-java-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-core\7.23.0\cucumber-core-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin\7.23.0\cucumber-gherkin-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.23.0\cucumber-gherkin-messages-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\gherkin\32.1.1\gherkin-32.1.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\messages\27.2.0\messages-27.2.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\testng-xml-formatter\0.3.1\testng-xml-formatter-0.3.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\datatable\7.23.0\datatable-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-plugin\7.23.0\cucumber-plugin-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\docstring\7.23.0\docstring-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\html-formatter\21.10.1\html-formatter-21.10.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\junit-xml-formatter\0.7.1\junit-xml-formatter-0.7.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Admin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-junit\7.23.0\cucumber-junit-7.23.0.jar;C:\Users\Admin\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Admin\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\Admin\.m2\repository\net\minidev\json-smart\2.5.0\json-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\net\minidev\accessors-smart\2.5.0\accessors-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;C:\Users\Admin\.m2\repository\org\slf4j\slf4j-api\2.0.11\slf4j-api-2.0.11.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\Admin\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\Admin\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\Admin\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\Admin\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\Admin\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\Admin\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\Admin\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\Admin\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\Admin\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\Admin\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\Admin\.m2\repository\org\json\json\20231013\json-20231013.jar;C:\Users\Admin\.m2\repository\com\relevantcodes\extentreports\2.41.2\extentreports-2.41.2.jar;C:\Users\Admin\.m2\repository\org\jsoup\jsoup\1.8.3\jsoup-1.8.3.jar;C:\Users\Admin\.m2\repository\org\xerial\sqlite-jdbc\3.8.11.1\sqlite-jdbc-3.8.11.1.jar;C:\Users\Admin\.m2\repository\org\freemarker\freemarker\2.3.23\freemarker-2.3.23.jar;C:\Users\Admin\.m2\repository\org\mongodb\mongodb-driver\3.0.4\mongodb-driver-3.0.4.jar;C:\Users\Admin\.m2\repository\org\mongodb\bson\3.0.4\bson-3.0.4.jar;C:\Users\Admin\.m2\repository\org\mongodb\mongodb-driver-core\3.0.4\mongodb-driver-core-3.0.4.jar;C:\Users\Admin\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\Admin\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17\bin"/>
+    <property name="sun.java.command" value="C:\Users\Admin\AppData\Local\Temp\surefire2468077666502739091\surefirebooter-20250907111159186_3.jar C:\Users\Admin\AppData\Local\Temp\surefire2468077666502739091 2025-09-07T11-11-58_648-jvmRun1 surefire-20250907111159186_1tmp surefire_0-20250907111159186_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Admin\.jenkins\workspace\ejagruti\target\test-classes;C:\Users\Admin\.jenkins\workspace\ejagruti\target\classes;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-java\4.32.0\selenium-java-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-api\4.32.0\selenium-api-4.32.0.jar;C:\Users\Admin\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.32.0\selenium-chrome-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.32.0\selenium-chromium-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-json\4.32.0\selenium-json-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.32.0\selenium-manager-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v134\4.32.0\selenium-devtools-v134-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v135\4.32.0\selenium-devtools-v135-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v136\4.32.0\selenium-devtools-v136-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.32.0\selenium-edge-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.32.0\selenium-firefox-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-http\4.32.0\selenium-http-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.32.0\selenium-ie-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.32.0\selenium-remote-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\com\google\guava\guava\33.4.8-jre\guava-33.4.8-jre.jar;C:\Users\Admin\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Admin\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Admin\.m2\repository\com\google\errorprone\error_prone_annotations\2.36.0\error_prone_annotations-2.36.0.jar;C:\Users\Admin\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-api\1.49.0\opentelemetry-api-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-context\1.49.0\opentelemetry-context-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.49.0\opentelemetry-exporter-logging-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.49.0\opentelemetry-sdk-common-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.49.0\opentelemetry-sdk-extension-autoconfigure-spi-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.49.0\opentelemetry-sdk-extension-autoconfigure-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.49.0\opentelemetry-sdk-trace-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.49.0\opentelemetry-sdk-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.49.0\opentelemetry-sdk-metrics-1.49.0.jar;C:\Users\Admin\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.49.0\opentelemetry-sdk-logs-1.49.0.jar;C:\Users\Admin\.m2\repository\net\bytebuddy\byte-buddy\1.17.5\byte-buddy-1.17.5.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-os\4.32.0\selenium-os-4.32.0.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.32.0\selenium-safari-driver-4.32.0.jar;C:\Users\Admin\.m2\repository\org\seleniumhq\selenium\selenium-support\4.32.0\selenium-support-4.32.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-java\7.23.0\cucumber-java-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-core\7.23.0\cucumber-core-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin\7.23.0\cucumber-gherkin-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.23.0\cucumber-gherkin-messages-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\gherkin\32.1.1\gherkin-32.1.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\messages\27.2.0\messages-27.2.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\testng-xml-formatter\0.3.1\testng-xml-formatter-0.3.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\query\13.6.0\query-13.6.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\tag-expressions\6.1.2\tag-expressions-6.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\datatable\7.23.0\datatable-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-plugin\7.23.0\cucumber-plugin-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\docstring\7.23.0\docstring-7.23.0.jar;C:\Users\Admin\.m2\repository\io\cucumber\html-formatter\21.10.1\html-formatter-21.10.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\junit-xml-formatter\0.7.1\junit-xml-formatter-0.7.1.jar;C:\Users\Admin\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\Admin\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Admin\.m2\repository\io\cucumber\cucumber-junit\7.23.0\cucumber-junit-7.23.0.jar;C:\Users\Admin\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Admin\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\Admin\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\Admin\.m2\repository\net\minidev\json-smart\2.5.0\json-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\net\minidev\accessors-smart\2.5.0\accessors-smart-2.5.0.jar;C:\Users\Admin\.m2\repository\org\ow2\asm\asm\9.3\asm-9.3.jar;C:\Users\Admin\.m2\repository\org\slf4j\slf4j-api\2.0.11\slf4j-api-2.0.11.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.15.2\jackson-databind-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.15.2\jackson-annotations-2.15.2.jar;C:\Users\Admin\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.15.2\jackson-core-2.15.2.jar;C:\Users\Admin\.m2\repository\io\github\bonigarcia\webdrivermanager\5.8.0\webdrivermanager-5.8.0.jar;C:\Users\Admin\.m2\repository\com\google\code\gson\gson\2.10.1\gson-2.10.1.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java\3.3.6\docker-java-3.3.6.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-core\3.3.6\docker-java-core-3.3.6.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\Admin\.m2\repository\org\bouncycastle\bcpkix-jdk18on\1.76\bcpkix-jdk18on-1.76.jar;C:\Users\Admin\.m2\repository\org\bouncycastle\bcprov-jdk18on\1.76\bcprov-jdk18on-1.76.jar;C:\Users\Admin\.m2\repository\org\bouncycastle\bcutil-jdk18on\1.76\bcutil-jdk18on-1.76.jar;C:\Users\Admin\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.3.6\docker-java-transport-httpclient5-3.3.6.jar;C:\Users\Admin\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\Admin\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\Admin\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\Admin\.m2\repository\org\apache\commons\commons-compress\1.26.1\commons-compress-1.26.1.jar;C:\Users\Admin\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\Admin\.m2\repository\commons-io\commons-io\2.15.1\commons-io-2.15.1.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\Admin\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-classic\1.4.14\logback-classic-1.4.14.jar;C:\Users\Admin\.m2\repository\ch\qos\logback\logback-core\1.4.14\logback-core-1.4.14.jar;C:\Users\Admin\.m2\repository\org\json\json\20231013\json-20231013.jar;C:\Users\Admin\.m2\repository\com\relevantcodes\extentreports\2.41.2\extentreports-2.41.2.jar;C:\Users\Admin\.m2\repository\org\jsoup\jsoup\1.8.3\jsoup-1.8.3.jar;C:\Users\Admin\.m2\repository\org\xerial\sqlite-jdbc\3.8.11.1\sqlite-jdbc-3.8.11.1.jar;C:\Users\Admin\.m2\repository\org\freemarker\freemarker\2.3.23\freemarker-2.3.23.jar;C:\Users\Admin\.m2\repository\org\mongodb\mongodb-driver\3.0.4\mongodb-driver-3.0.4.jar;C:\Users\Admin\.m2\repository\org\mongodb\bson\3.0.4\bson-3.0.4.jar;C:\Users\Admin\.m2\repository\org\mongodb\mongodb-driver-core\3.0.4\mongodb-driver-core-3.0.4.jar;C:\Users\Admin\.m2\repository\org\apache\logging\log4j\log4j-core\2.23.1\log4j-core-2.23.1.jar;C:\Users\Admin\.m2\repository\org\apache\logging\log4j\log4j-api\2.23.1\log4j-api-2.23.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Admin"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Admin\.jenkins\workspace\ejagruti"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Admin\AppData\Local\Temp\surefire2468077666502739091\surefirebooter-20250907111159186_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.16+8"/>
+    <property name="user.name" value="Admin"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.16+8"/>
+    <property name="localRepository" value="C:\Users\Admin\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Admin\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.16"/>
+    <property name="cucumber.filter.tags" value="@smoke"/>
+    <property name="user.dir" value="C:\Users\Admin\.jenkins\workspace\ejagruti"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-17/bin;C:\Program Files\Eclipse Adoptium\jdk-17/bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Users\Admin\Downloads\mongosh-1.10.6-win32-x64;C:\Program Files\MongoDB\mongosh-1.10.6-win32-x64\bin;C:\ejagruti-Automation\maven\bin;C:\ejagruti-Automation\maven\bin;C:\Program Files\Java\jdk-24.0.1;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Eclipse Adoptium\jdk-17;C:\Program Files\Eclipse Adoptium;C:\Program Files\Eclipse Adoptium\jdk-17\bin;C:\Users\Admin\AppData\Local\Microsoft\WindowsApps;C:\Users\Admin\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Admin\AppData\Roaming\npm;C:\Program Files\nodejs;C:\Users\Admin\AppData\Local\GitHubDesktop\bin;C:\AppServ\Apache2.2\bin;C:\AppServ\php5;C:\AppServ\MySQL\bin;C:\Program Files\Eclipse Adoptium\jdk-17;C:\Program Files\Eclipse Adoptium;C:\Program Files\Eclipse Adoptium\jdk-17\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.16+8"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="Verify Business Plan revenue calculation And analytics with displayed values" classname="Business Revenue Plan functionality" time="25.336">
+    <failure message="&lt;br&gt;Expected: -86.000&lt;br&gt;Found: -430.00" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: <br>Expected: -86.000<br>Found: -430.00
+	at ejagruti.gfl.SeleniumOperations.compareCapturedValue(SeleniumOperations.java:274)
+	at ejagruti.pfl.background.compareCapturedValue(background.java:60)
+	at ✽.the displayed variable "momDec" should be equal to "-86.000"(file:///C:/Users/Admin/.jenkins/workspace/ejagruti/src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/BusinessPlan.feature:104)
+]]></failure>
+    <system-out><![CDATA[-------- TEST SUITE STARTED --------
+Loaded properties for environment: {email_id=ejagruti@gmail.com, file_path=src/test/resources, environment_name=sit, file_name=myproperties, report.path=target/MyReport.html , browser_name=chrome}
+
+@smoke @BusinessPlanCalculator @business01
+Scenario: Verify Business Plan revenue calculation And analytics with displayed values                            # src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/BusinessPlan.feature:31
+-------- TEST CASE STARTED: Verify Business Plan revenue calculation And analytics with displayed values
+Tags: [@smoke, @BusinessPlanCalculator, @business01]
+11:12:07.306 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.8.0
+11:12:08.831 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=139 in cache (valid until 11:55:10 07/09/2025 IST)
+11:12:08.835 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome139=139.0.7258.154 in cache (valid until 09:55:00 08/09/2025 IST)
+11:12:08.836 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+11:12:08.934 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 139.0.7258.154 found in cache
+11:12:08.937 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[11:12:18] INFO  Log - Browser launched: Chrome
+  Given user launches the "Chrome" browser                                                                        # ejagruti.pfl.background.launchbrowser(java.lang.String)
+[11:12:19] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+  And user enters the URL "http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login"                                    # ejagruti.pfl.background.launchURL(java.lang.String)
+[11:12:19] INFO  Log - User on login page
+  Given user is on the tariefdeal login page                                                                      # ejagruti.pfl.background.loginpagecheck()
+11:12:19.605 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['username']
+[11:12:20] INFO  Log - Text entered successfully: ejagruti
+  When user enters "ejagruti" in "login_page>>username" textbox                                                   # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:20.366 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['password']
+[11:12:20] INFO  Log - Text entered successfully: Admin@123
+  And user enters "Admin@123" in "login_page>>password" textbox                                                   # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:20.614 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['login_btn']
+[11:12:20] INFO  Log - Clicked successfully: login_page>>login_btn
+  And user clicks on "login_page>>login_btn"                                                                      # ejagruti.pfl.background.clickElement(java.lang.String)
+11:12:20.933 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['welcome_message']
+[11:12:22] INFO  Log - Message verified successfully
+  Then user should see message "Welcome to eJagruti!!!" in "login_page>>welcome_message"                          # ejagruti.pfl.background.verifyMessage(java.lang.String,java.lang.String)
+11:12:22.546 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['task_menu']
+[11:12:22] INFO  Log - Hovered successfully: businessplan_page>>task_menu
+  And user hovers over the "businessplan_page>>task_menu" menu                                                    # ejagruti.pfl.background.hoverTaskMenu(java.lang.String)
+11:12:22.970 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['businessplan_link']
+[11:12:23] INFO  Log - Clicked successfully: businessplan_page>>businessplan_link
+  And user clicks on "businessplan_page>>businessplan_link"                                                       # ejagruti.pfl.background.clickElement(java.lang.String)
+11:12:23.526 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['apr']
+[11:12:23] INFO  Log - Text entered successfully: 20000
+  And user enters "20000" in "businessplan_page>>revenue_fields>>apr" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:23.825 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['may']
+[11:12:24] INFO  Log - Text entered successfully: 21000
+  And user enters "21000" in "businessplan_page>>revenue_fields>>may" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:24.078 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['jun']
+[11:12:24] INFO  Log - Text entered successfully: 22000
+  And user enters "22000" in "businessplan_page>>revenue_fields>>jun" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:24.328 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['jul']
+[11:12:24] INFO  Log - Text entered successfully: 23000
+  And user enters "23000" in "businessplan_page>>revenue_fields>>jul" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:24.632 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['aug']
+[11:12:24] INFO  Log - Text entered successfully: 24000
+  And user enters "24000" in "businessplan_page>>revenue_fields>>aug" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:24.850 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['sep']
+[11:12:25] INFO  Log - Text entered successfully: 25000
+  And user enters "25000" in "businessplan_page>>revenue_fields>>sep" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:25.087 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['oct']
+[11:12:25] INFO  Log - Text entered successfully: 26000
+  And user enters "26000" in "businessplan_page>>revenue_fields>>oct" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:25.338 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['nov']
+[11:12:25] INFO  Log - Text entered successfully: 27000
+  And user enters "27000" in "businessplan_page>>revenue_fields>>nov" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:25.570 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['dec']
+[11:12:25] INFO  Log - Text entered successfully: 28000
+  And user enters "28000" in "businessplan_page>>revenue_fields>>dec" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:25.762 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['jan']
+[11:12:26] INFO  Log - Text entered successfully: 29000
+  And user enters "29000" in "businessplan_page>>revenue_fields>>jan" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:26.027 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['feb']
+[11:12:26] INFO  Log - Text entered successfully: 30000
+  And user enters "30000" in "businessplan_page>>revenue_fields>>feb" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:26.410 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['revenue_fields']['mar']
+[11:12:26] INFO  Log - Text entered successfully: 31000
+  And user enters "31000" in "businessplan_page>>revenue_fields>>mar" textbox                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:26.792 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['calculate_btn']
+[11:12:27] INFO  Log - Clicked successfully: businessplan_page>>calculate_btn
+  And user clicks on "businessplan_page>>calculate_btn"                                                           # ejagruti.pfl.background.clickElement(java.lang.String)
+11:12:27.122 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_revenue']['q1']
+11:12:27.128 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:27] INFO  Log - Captured successfully: q1Revenue = 63000
+  And user captures the value from "businessplan_page>>quarter_revenue>>q1" and stores it in variable "q1Revenue" # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:27.410 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_revenue']['q2']
+11:12:27.412 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:27] INFO  Log - Captured successfully: q2Revenue = 72000
+  And user captures the value from "businessplan_page>>quarter_revenue>>q2" and stores it in variable "q2Revenue" # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:27.512 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_revenue']['q3']
+11:12:27.524 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:27] INFO  Log - Captured successfully: q3Revenue = 81000
+  And user captures the value from "businessplan_page>>quarter_revenue>>q3" and stores it in variable "q3Revenue" # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:27.618 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_revenue']['q4']
+11:12:27.620 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:27] INFO  Log - Captured successfully: q4Revenue = 90000
+  And user captures the value from "businessplan_page>>quarter_revenue>>q4" and stores it in variable "q4Revenue" # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+[11:12:27] INFO  Log - Comparison successful: q1Revenue = 63000
+  And the displayed variable "q1Revenue" should be equal to "63000"                                               # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:27] INFO  Log - Comparison successful: q2Revenue = 72000
+  And the displayed variable "q2Revenue" should be equal to "72000"                                               # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:27] INFO  Log - Comparison successful: q3Revenue = 81000
+  And the displayed variable "q3Revenue" should be equal to "81000"                                               # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:27] INFO  Log - Comparison successful: q4Revenue = 90000
+  And the displayed variable "q4Revenue" should be equal to "90000"                                               # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+11:12:27.772 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_qoq']['q1']
+11:12:27.775 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:28] INFO  Log - Captured successfully: q1QoQ = -37.000
+  And user captures the value from "businessplan_page>>quarter_qoq>>q1" and stores it in variable "q1QoQ"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:28.012 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_qoq']['q2']
+11:12:28.017 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:28] INFO  Log - Captured successfully: q2QoQ = -85.600
+  And user captures the value from "businessplan_page>>quarter_qoq>>q2" and stores it in variable "q2QoQ"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:28.269 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_qoq']['q3']
+11:12:28.271 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:28] INFO  Log - Captured successfully: q3QoQ = -88.429
+  And user captures the value from "businessplan_page>>quarter_qoq>>q3" and stores it in variable "q3QoQ"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:28.375 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['quarter_qoq']['q4']
+11:12:28.377 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:28] INFO  Log - Captured successfully: q4QoQ = -2.5000
+  And user captures the value from "businessplan_page>>quarter_qoq>>q4" and stores it in variable "q4QoQ"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+[11:12:28] INFO  Log - Comparison successful: q1QoQ = -37.000
+  And the displayed variable "q1QoQ" should be equal to "-37.000"                                                 # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:28] INFO  Log - Comparison successful: q2QoQ = -85.600
+  And the displayed variable "q2QoQ" should be equal to "-85.600"                                                 # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:28] INFO  Log - Comparison successful: q3QoQ = -88.429
+  And the displayed variable "q3QoQ" should be equal to "-88.429"                                                 # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:28] INFO  Log - Comparison successful: q4QoQ = -2.5000
+  And the displayed variable "q4QoQ" should be equal to "-2.5000"                                                 # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+11:12:28.524 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['apr']
+11:12:28.526 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:28] INFO  Log - Captured successfully: momApr = 100.00
+  And user captures the value from "businessplan_page>>month_mom>>apr" and stores it in variable "momApr"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:28.634 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['may']
+11:12:28.636 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:28] INFO  Log - Captured successfully: momMay = -47.500
+  And user captures the value from "businessplan_page>>month_mom>>may" and stores it in variable "momMay"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:28.737 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['jun']
+11:12:28.740 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:28] INFO  Log - Captured successfully: momJun = -56.000
+  And user captures the value from "businessplan_page>>month_mom>>jun" and stores it in variable "momJun"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:28.860 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['jul']
+11:12:28.862 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momJul = -77.000
+  And user captures the value from "businessplan_page>>month_mom>>jul" and stores it in variable "momJul"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.068 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['aug']
+11:12:29.070 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momAug = -84.000
+  And user captures the value from "businessplan_page>>month_mom>>aug" and stores it in variable "momAug"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.413 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['sep']
+11:12:29.416 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momSep = -90.000
+  And user captures the value from "businessplan_page>>month_mom>>sep" and stores it in variable "momSep"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.513 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['oct']
+11:12:29.516 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momOct = -91.333
+  And user captures the value from "businessplan_page>>month_mom>>oct" and stores it in variable "momOct"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.615 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['nov']
+11:12:29.617 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momNov = -86.500
+  And user captures the value from "businessplan_page>>month_mom>>nov" and stores it in variable "momNov"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.723 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['dec']
+11:12:29.725 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momDec = -430.00
+  And user captures the value from "businessplan_page>>month_mom>>dec" and stores it in variable "momDec"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.834 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['jan']
+11:12:29.836 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momJan = -80.667
+  And user captures the value from "businessplan_page>>month_mom>>jan" and stores it in variable "momJan"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.937 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['feb']
+11:12:29.939 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:29] INFO  Log - Captured successfully: momFeb = -80.000
+  And user captures the value from "businessplan_page>>month_mom>>feb" and stores it in variable "momFeb"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:12:29.985 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['businessplan_page']['month_mom']['mar']
+11:12:29.986 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:12:30] INFO  Log - Captured successfully: momMar = -69.000
+  And user captures the value from "businessplan_page>>month_mom>>mar" and stores it in variable "momMar"         # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momApr = 100.00
+  And the displayed variable "momApr" should be equal to "100.00"                                                 # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momMay = -47.500
+  And the displayed variable "momMay" should be equal to "-47.500"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momJun = -56.000
+  And the displayed variable "momJun" should be equal to "-56.000"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momJul = -77.000
+  And the displayed variable "momJul" should be equal to "-77.000"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momAug = -84.000
+  And the displayed variable "momAug" should be equal to "-84.000"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momSep = -90.000
+  And the displayed variable "momSep" should be equal to "-90.000"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momOct = -91.333
+  And the displayed variable "momOct" should be equal to "-91.333"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] INFO  Log - Comparison successful: momNov = -86.500
+  And the displayed variable "momNov" should be equal to "-86.500"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+[11:12:30] ERROR Log - Comparison failed: momDec
+  And the displayed variable "momDec" should be equal to "-86.000"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+      java.lang.AssertionError: <br>Expected: -86.000<br>Found: -430.00
+      	at ejagruti.gfl.SeleniumOperations.compareCapturedValue(SeleniumOperations.java:274)
+      	at ejagruti.pfl.background.compareCapturedValue(background.java:60)
+      	at âœ½.the displayed variable "momDec" should be equal to "-86.000"(file:///C:/Users/Admin/.jenkins/workspace/ejagruti/src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/BusinessPlan.feature:104)
+  And the displayed variable "momJan" should be equal to "-80.667"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+  And the displayed variable "momFeb" should be equal to "-80.000"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+  And the displayed variable "momMar" should be equal to "-69.000"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+Scenario Failed: Verify Business Plan revenue calculation And analytics with displayed values
+Error: Step failed - check logs for stacktrace.
+]]></system-out>
+    <system-err><![CDATA[Sep 07, 2025 11:12:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 136; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="Verify Compound Interest Rate Calculator with static inputs" classname="Compound Interest Rate Calculator functionality" time="39.773">
+    <failure message="&lt;br&gt;Expected: 120&lt;br&gt;Found: 1.12" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: <br>Expected: 120<br>Found: 1.12
+	at ejagruti.gfl.SeleniumOperations.compareCapturedValue(SeleniumOperations.java:274)
+	at ejagruti.pfl.background.compareCapturedValue(background.java:60)
+	at ✽.the displayed variable "interestAmount" should be equal to "120"(file:///C:/Users/Admin/.jenkins/workspace/ejagruti/src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/InterestRateCalculator.feature:45)
+]]></failure>
+    <system-out><![CDATA[
+@smoke @CompoundInterestRateCalculator @calculator01
+Scenario: Verify Compound Interest Rate Calculator with static inputs                                                 # src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/InterestRateCalculator.feature:29
+-------- TEST CASE STARTED: Verify Compound Interest Rate Calculator with static inputs
+Tags: [@smoke, @CompoundInterestRateCalculator, @calculator01]
+11:12:31.602 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.8.0
+11:12:31.708 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=139 in cache (valid until 11:55:10 07/09/2025 IST)
+11:12:31.716 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome139=139.0.7258.154 in cache (valid until 09:55:00 08/09/2025 IST)
+11:12:31.717 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+11:12:31.803 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 139.0.7258.154 found in cache
+11:12:31.805 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[11:12:36] INFO  Log - Browser launched: Chrome
+  Given user launches the "Chrome" browser                                                                            # ejagruti.pfl.background.launchbrowser(java.lang.String)
+[11:12:36] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+  And user enters the URL "http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login"                                        # ejagruti.pfl.background.launchURL(java.lang.String)
+[11:12:36] INFO  Log - User on login page
+  Given user is on the tariefdeal login page                                                                          # ejagruti.pfl.background.loginpagecheck()
+11:12:36.843 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['username']
+[11:12:37] INFO  Log - Text entered successfully: ejagruti
+  When user enters "ejagruti" in "login_page>>username" textbox                                                       # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:37.170 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['password']
+[11:12:37] INFO  Log - Text entered successfully: Admin@123
+  And user enters "Admin@123" in "login_page>>password" textbox                                                       # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:37.505 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['login_btn']
+[11:12:37] INFO  Log - Clicked successfully: login_page>>login_btn
+  And user clicks on "login_page>>login_btn"                                                                          # ejagruti.pfl.background.clickElement(java.lang.String)
+11:12:37.720 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['welcome_message']
+[11:12:38] INFO  Log - Message verified successfully
+  Then user should see message "Welcome to eJagruti!!!" in "login_page>>welcome_message"                              # ejagruti.pfl.background.verifyMessage(java.lang.String,java.lang.String)
+11:12:38.700 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['task_menu']
+[11:12:38] INFO  Log - Hovered successfully: calculator_page>>task_menu
+  And user hovers over the "calculator_page>>task_menu" menu                                                          # ejagruti.pfl.background.hoverTaskMenu(java.lang.String)
+11:12:38.920 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['calculator_link']
+[11:12:39] INFO  Log - Clicked successfully: calculator_page>>calculator_link
+  And user clicks on "calculator_page>>calculator_link"                                                               # ejagruti.pfl.background.clickElement(java.lang.String)
+11:12:39.352 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['calculator_heading']
+[11:12:39] INFO  Log - Page heading verified: COMPOUND INTEREST CALCUALTOR
+  Then user should land on the "calculator_page>>calculator_heading" page with heading "COMPOUND INTEREST CALCUALTOR" # ejagruti.pfl.background.verifyPageHeading(java.lang.String,java.lang.String)
+11:12:39.409 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['loan_amount']
+[11:12:39] INFO  Log - Text entered successfully: 100
+  And user enters "100" in "calculator_page>>loan_amount" textbox                                                     # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:39.645 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['interest_rate']
+[11:12:39] INFO  Log - Text entered successfully: 12
+  And user enters "12" in "calculator_page>>interest_rate" textbox                                                    # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:39.848 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['loan_period']
+[11:12:40] INFO  Log - Text entered successfully: 1
+  And user enters "1" in "calculator_page>>loan_period" textbox                                                       # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:12:40.009 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['calculate_btn']
+[11:12:40] INFO  Log - Clicked successfully: calculator_page>>calculate_btn
+  And user clicks on "calculator_page>>calculate_btn"                                                                 # ejagruti.pfl.background.clickElement(java.lang.String)
+11:12:40.183 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['interest_amount']
+11:12:40.186 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:13:11] INFO  Log - Captured successfully: interestAmount = 1.12
+  And user captures the value from "calculator_page>>interest_amount" and stores it in variable "interestAmount"      # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+11:13:11.465 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['total_amount']
+11:13:11.470 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['calculator_page']['processing_message']
+[11:13:11] INFO  Log - Captured successfully: totalAmount = 101.12
+  And user captures the value from "calculator_page>>total_amount" and stores it in variable "totalAmount"            # ejagruti.pfl.background.captureAmount(java.lang.String,java.lang.String)
+[11:13:11] ERROR Log - Comparison failed: interestAmount
+  And the displayed variable "interestAmount" should be equal to "120"                                                # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+      java.lang.AssertionError: <br>Expected: 120<br>Found: 1.12
+      	at ejagruti.gfl.SeleniumOperations.compareCapturedValue(SeleniumOperations.java:274)
+      	at ejagruti.pfl.background.compareCapturedValue(background.java:60)
+      	at âœ½.the displayed variable "interestAmount" should be equal to "120"(file:///C:/Users/Admin/.jenkins/workspace/ejagruti/src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/InterestRateCalculator.feature:45)
+  And the displayed variable "totalAmount" should be equal to "112"                                                   # ejagruti.pfl.background.compareCapturedValue(java.lang.String,java.lang.String)
+Scenario Failed: Verify Compound Interest Rate Calculator with static inputs
+Error: Step failed - check logs for stacktrace.
+]]></system-out>
+    <system-err><![CDATA[Sep 07, 2025 11:12:36 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 136; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="Verify login functionality with valid credentials" classname="Login" time="9.983">
+    <system-out><![CDATA[
+@smoke @Login @login01
+Scenario: Verify login functionality with valid credentials                              # src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/login.feature:29
+-------- TEST CASE STARTED: Verify login functionality with valid credentials
+Tags: [@smoke, @Login, @login01]
+11:13:11.720 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.8.0
+11:13:11.764 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=139 in cache (valid until 11:55:10 07/09/2025 IST)
+11:13:11.766 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome139=139.0.7258.154 in cache (valid until 09:55:00 08/09/2025 IST)
+11:13:11.766 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+11:13:11.827 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 139.0.7258.154 found in cache
+11:13:11.829 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[11:13:16] INFO  Log - Browser launched: Chrome
+  Given user launches the "Chrome" browser                                               # ejagruti.pfl.background.launchbrowser(java.lang.String)
+[11:13:17] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+  And user enters the URL "http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login"           # ejagruti.pfl.background.launchURL(java.lang.String)
+[11:13:17] INFO  Log - User on login page
+  Given user is on the tariefdeal login page                                             # ejagruti.pfl.background.loginpagecheck()
+11:13:17.912 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['username']
+[11:13:18] INFO  Log - Text entered successfully: ejagruti
+  When user enters "ejagruti" in "login_page>>username" textbox                          # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:13:18.859 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['password']
+[11:13:19] INFO  Log - Text entered successfully: Admin@123
+  And user enters "Admin@123" in "login_page>>password" textbox                          # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:13:19.399 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['login_btn']
+[11:13:19] INFO  Log - Clicked successfully: login_page>>login_btn
+  And user clicks on "login_page>>login_btn"                                             # ejagruti.pfl.background.clickElement(java.lang.String)
+11:13:19.865 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['welcome_message']
+[11:13:21] INFO  Log - Message verified successfully
+  Then user should see message "Welcome to eJagruti!!!" in "login_page>>welcome_message" # ejagruti.pfl.background.verifyMessage(java.lang.String,java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Sep 07, 2025 11:13:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 136; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="Verify login functionality with invalid credentials" classname="Login" time="8.421">
+    <system-out><![CDATA[
+@smoke @Login @login02
+Scenario: Verify login functionality with invalid credentials                                                       # src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/login.feature:41
+-------- TEST CASE STARTED: Verify login functionality with invalid credentials
+Tags: [@smoke, @Login, @login02]
+11:13:21.648 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.8.0
+11:13:21.693 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=139 in cache (valid until 11:55:10 07/09/2025 IST)
+11:13:21.694 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome139=139.0.7258.154 in cache (valid until 09:55:00 08/09/2025 IST)
+11:13:21.695 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+11:13:21.768 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 139.0.7258.154 found in cache
+11:13:21.770 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[11:13:25] INFO  Log - Browser launched: Chrome
+  Given user launches the "Chrome" browser                                                                          # ejagruti.pfl.background.launchbrowser(java.lang.String)
+[11:13:26] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+  And user enters the URL "http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login"                                      # ejagruti.pfl.background.launchURL(java.lang.String)
+[11:13:26] INFO  Log - User on login page
+  Given user is on the tariefdeal login page                                                                        # ejagruti.pfl.background.loginpagecheck()
+11:13:26.650 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['username']
+[11:13:27] INFO  Log - Text entered successfully: admin
+  When user enters "admin" in "login_page>>username" textbox                                                        # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:13:27.171 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['password']
+[11:13:27] INFO  Log - Text entered successfully: admin
+  And user enters "admin" in "login_page>>password" textbox                                                         # ejagruti.pfl.background.enterText(java.lang.String,java.lang.String)
+11:13:27.479 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['login_btn']
+[11:13:27] INFO  Log - Clicked successfully: login_page>>login_btn
+  And user clicks on "login_page>>login_btn"                                                                        # ejagruti.pfl.background.clickElement(java.lang.String)
+11:13:27.733 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['invalid_message']
+[11:13:29] INFO  Log - Message verified successfully
+  Then user should see message "Invalid Username or password. Please try again!!!" in "login_page>>invalid_message" # ejagruti.pfl.background.verifyMessage(java.lang.String,java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Sep 07, 2025 11:13:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 136; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+  <testcase name="Verify login functionality with empty credentials" classname="Login" time="12.883">
+    <system-out><![CDATA[
+@smoke @Login @login03
+Scenario: Verify login functionality with empty credentials                                                # src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/login.feature:53
+-------- TEST CASE STARTED: Verify login functionality with empty credentials
+Tags: [@smoke, @Login, @login03]
+11:13:30.896 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Using WebDriverManager 5.8.0
+11:13:31.245 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome=139 in cache (valid until 11:55:10 07/09/2025 IST)
+11:13:31.246 [main] DEBUG io.github.bonigarcia.wdm.cache.ResolutionCache -- Resolution chrome139=139.0.7258.154 in cache (valid until 09:55:00 08/09/2025 IST)
+11:13:31.246 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Using chromedriver 139.0.7258.154 (resolved driver for Chrome 139)
+11:13:31.318 [main] DEBUG io.github.bonigarcia.wdm.WebDriverManager -- Driver chromedriver 139.0.7258.154 found in cache
+11:13:31.320 [main] INFO io.github.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as C:\Users\Admin\.cache\selenium\chromedriver\win64\139.0.7258.154\chromedriver.exe
+[11:13:38] INFO  Log - Browser launched: Chrome
+  Given user launches the "Chrome" browser                                                                 # ejagruti.pfl.background.launchbrowser(java.lang.String)
+[11:13:39] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+  And user enters the URL "http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login"                             # ejagruti.pfl.background.launchURL(java.lang.String)
+[11:13:39] INFO  Log - User on login page
+  Given user is on the tariefdeal login page                                                               # ejagruti.pfl.background.loginpagecheck()
+11:13:39.946 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['login_btn']
+[11:13:42] INFO  Log - Clicked successfully: login_page>>login_btn
+  And user clicks on "login_page>>login_btn"                                                               # ejagruti.pfl.background.clickElement(java.lang.String)
+11:13:42.165 [main] DEBUG com.jayway.jsonpath.internal.path.CompiledPath -- Evaluating path: $['login_page']['empty_message']
+[11:13:42] INFO  Log - Message verified successfully
+  Then user should see message "Please enter valid username or password!!!" in "login_page>>empty_message" # ejagruti.pfl.background.verifyMessage(java.lang.String,java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[Sep 07, 2025 11:13:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 139, returning the closest version; found: 136; Please update to a Selenium version that supports CDP version 139
+]]></system-err>
+  </testcase>
+</testsuite>
