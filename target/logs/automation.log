@@ -1,95 +1,95 @@
-[2025-09-07 11:12:18] INFO  Log - Browser launched: Chrome
-[2025-09-07 11:12:19] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
-[2025-09-07 11:12:19] INFO  Log - User on login page
-[2025-09-07 11:12:20] INFO  Log - Text entered successfully: ejagruti
-[2025-09-07 11:12:20] INFO  Log - Text entered successfully: Admin@123
-[2025-09-07 11:12:20] INFO  Log - Clicked successfully: login_page>>login_btn
-[2025-09-07 11:12:22] INFO  Log - Message verified successfully
-[2025-09-07 11:12:22] INFO  Log - Hovered successfully: businessplan_page>>task_menu
-[2025-09-07 11:12:23] INFO  Log - Clicked successfully: businessplan_page>>businessplan_link
-[2025-09-07 11:12:23] INFO  Log - Text entered successfully: 20000
-[2025-09-07 11:12:24] INFO  Log - Text entered successfully: 21000
-[2025-09-07 11:12:24] INFO  Log - Text entered successfully: 22000
-[2025-09-07 11:12:24] INFO  Log - Text entered successfully: 23000
-[2025-09-07 11:12:24] INFO  Log - Text entered successfully: 24000
-[2025-09-07 11:12:25] INFO  Log - Text entered successfully: 25000
-[2025-09-07 11:12:25] INFO  Log - Text entered successfully: 26000
-[2025-09-07 11:12:25] INFO  Log - Text entered successfully: 27000
-[2025-09-07 11:12:25] INFO  Log - Text entered successfully: 28000
-[2025-09-07 11:12:26] INFO  Log - Text entered successfully: 29000
-[2025-09-07 11:12:26] INFO  Log - Text entered successfully: 30000
-[2025-09-07 11:12:26] INFO  Log - Text entered successfully: 31000
-[2025-09-07 11:12:27] INFO  Log - Clicked successfully: businessplan_page>>calculate_btn
-[2025-09-07 11:12:27] INFO  Log - Captured successfully: q1Revenue = 63000
-[2025-09-07 11:12:27] INFO  Log - Captured successfully: q2Revenue = 72000
-[2025-09-07 11:12:27] INFO  Log - Captured successfully: q3Revenue = 81000
-[2025-09-07 11:12:27] INFO  Log - Captured successfully: q4Revenue = 90000
-[2025-09-07 11:12:27] INFO  Log - Comparison successful: q1Revenue = 63000
-[2025-09-07 11:12:27] INFO  Log - Comparison successful: q2Revenue = 72000
-[2025-09-07 11:12:27] INFO  Log - Comparison successful: q3Revenue = 81000
-[2025-09-07 11:12:27] INFO  Log - Comparison successful: q4Revenue = 90000
-[2025-09-07 11:12:28] INFO  Log - Captured successfully: q1QoQ = -37.000
-[2025-09-07 11:12:28] INFO  Log - Captured successfully: q2QoQ = -85.600
-[2025-09-07 11:12:28] INFO  Log - Captured successfully: q3QoQ = -88.429
-[2025-09-07 11:12:28] INFO  Log - Captured successfully: q4QoQ = -2.5000
-[2025-09-07 11:12:28] INFO  Log - Comparison successful: q1QoQ = -37.000
-[2025-09-07 11:12:28] INFO  Log - Comparison successful: q2QoQ = -85.600
-[2025-09-07 11:12:28] INFO  Log - Comparison successful: q3QoQ = -88.429
-[2025-09-07 11:12:28] INFO  Log - Comparison successful: q4QoQ = -2.5000
-[2025-09-07 11:12:28] INFO  Log - Captured successfully: momApr = 100.00
-[2025-09-07 11:12:28] INFO  Log - Captured successfully: momMay = -47.500
-[2025-09-07 11:12:28] INFO  Log - Captured successfully: momJun = -56.000
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momJul = -77.000
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momAug = -84.000
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momSep = -90.000
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momOct = -91.333
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momNov = -86.500
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momDec = -430.00
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momJan = -80.667
-[2025-09-07 11:12:29] INFO  Log - Captured successfully: momFeb = -80.000
-[2025-09-07 11:12:30] INFO  Log - Captured successfully: momMar = -69.000
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momApr = 100.00
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momMay = -47.500
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momJun = -56.000
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momJul = -77.000
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momAug = -84.000
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momSep = -90.000
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momOct = -91.333
-[2025-09-07 11:12:30] INFO  Log - Comparison successful: momNov = -86.500
-[2025-09-07 11:12:30] ERROR Log - Comparison failed: momDec
-[2025-09-07 11:12:36] INFO  Log - Browser launched: Chrome
-[2025-09-07 11:12:36] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
-[2025-09-07 11:12:36] INFO  Log - User on login page
-[2025-09-07 11:12:37] INFO  Log - Text entered successfully: ejagruti
-[2025-09-07 11:12:37] INFO  Log - Text entered successfully: Admin@123
-[2025-09-07 11:12:37] INFO  Log - Clicked successfully: login_page>>login_btn
-[2025-09-07 11:12:38] INFO  Log - Message verified successfully
-[2025-09-07 11:12:38] INFO  Log - Hovered successfully: calculator_page>>task_menu
-[2025-09-07 11:12:39] INFO  Log - Clicked successfully: calculator_page>>calculator_link
-[2025-09-07 11:12:39] INFO  Log - Page heading verified: COMPOUND INTEREST CALCUALTOR
-[2025-09-07 11:12:39] INFO  Log - Text entered successfully: 100
-[2025-09-07 11:12:39] INFO  Log - Text entered successfully: 12
-[2025-09-07 11:12:40] INFO  Log - Text entered successfully: 1
-[2025-09-07 11:12:40] INFO  Log - Clicked successfully: calculator_page>>calculate_btn
-[2025-09-07 11:13:11] INFO  Log - Captured successfully: interestAmount = 1.12
-[2025-09-07 11:13:11] INFO  Log - Captured successfully: totalAmount = 101.12
-[2025-09-07 11:13:11] ERROR Log - Comparison failed: interestAmount
-[2025-09-07 11:13:16] INFO  Log - Browser launched: Chrome
-[2025-09-07 11:13:17] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
-[2025-09-07 11:13:17] INFO  Log - User on login page
-[2025-09-07 11:13:18] INFO  Log - Text entered successfully: ejagruti
-[2025-09-07 11:13:19] INFO  Log - Text entered successfully: Admin@123
-[2025-09-07 11:13:19] INFO  Log - Clicked successfully: login_page>>login_btn
-[2025-09-07 11:13:21] INFO  Log - Message verified successfully
-[2025-09-07 11:13:25] INFO  Log - Browser launched: Chrome
-[2025-09-07 11:13:26] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
-[2025-09-07 11:13:26] INFO  Log - User on login page
-[2025-09-07 11:13:27] INFO  Log - Text entered successfully: admin
-[2025-09-07 11:13:27] INFO  Log - Text entered successfully: admin
-[2025-09-07 11:13:27] INFO  Log - Clicked successfully: login_page>>login_btn
-[2025-09-07 11:13:29] INFO  Log - Message verified successfully
-[2025-09-07 11:13:38] INFO  Log - Browser launched: Chrome
-[2025-09-07 11:13:39] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
-[2025-09-07 11:13:39] INFO  Log - User on login page
-[2025-09-07 11:13:42] INFO  Log - Clicked successfully: login_page>>login_btn
-[2025-09-07 11:13:42] INFO  Log - Message verified successfully
+[2025-09-13 10:26:19] INFO  Log - Browser launched: Chrome
+[2025-09-13 10:26:21] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+[2025-09-13 10:26:21] INFO  Log - User on login page
+[2025-09-13 10:26:22] INFO  Log - Text entered successfully: ejagruti
+[2025-09-13 10:26:22] INFO  Log - Text entered successfully: Admin@123
+[2025-09-13 10:26:23] INFO  Log - Clicked successfully: login_page>>login_btn
+[2025-09-13 10:26:24] INFO  Log - Message verified successfully
+[2025-09-13 10:26:25] INFO  Log - Hovered successfully: businessplan_page>>task_menu
+[2025-09-13 10:26:25] INFO  Log - Clicked successfully: businessplan_page>>businessplan_link
+[2025-09-13 10:26:26] INFO  Log - Text entered successfully: 20000
+[2025-09-13 10:26:26] INFO  Log - Text entered successfully: 21000
+[2025-09-13 10:26:27] INFO  Log - Text entered successfully: 22000
+[2025-09-13 10:26:27] INFO  Log - Text entered successfully: 23000
+[2025-09-13 10:26:28] INFO  Log - Text entered successfully: 24000
+[2025-09-13 10:26:29] INFO  Log - Text entered successfully: 25000
+[2025-09-13 10:26:29] INFO  Log - Text entered successfully: 26000
+[2025-09-13 10:26:30] INFO  Log - Text entered successfully: 27000
+[2025-09-13 10:26:30] INFO  Log - Text entered successfully: 28000
+[2025-09-13 10:26:31] INFO  Log - Text entered successfully: 29000
+[2025-09-13 10:26:31] INFO  Log - Text entered successfully: 30000
+[2025-09-13 10:26:32] INFO  Log - Text entered successfully: 31000
+[2025-09-13 10:26:32] INFO  Log - Clicked successfully: businessplan_page>>calculate_btn
+[2025-09-13 10:26:32] INFO  Log - Captured successfully: q1Revenue = 63000
+[2025-09-13 10:26:32] INFO  Log - Captured successfully: q2Revenue = 72000
+[2025-09-13 10:26:32] INFO  Log - Captured successfully: q3Revenue = 81000
+[2025-09-13 10:26:32] INFO  Log - Captured successfully: q4Revenue = 90000
+[2025-09-13 10:26:32] INFO  Log - Comparison successful: q1Revenue = 63000
+[2025-09-13 10:26:32] INFO  Log - Comparison successful: q2Revenue = 72000
+[2025-09-13 10:26:32] INFO  Log - Comparison successful: q3Revenue = 81000
+[2025-09-13 10:26:32] INFO  Log - Comparison successful: q4Revenue = 90000
+[2025-09-13 10:26:32] INFO  Log - Captured successfully: q1QoQ = -37.000
+[2025-09-13 10:26:32] INFO  Log - Captured successfully: q2QoQ = -85.600
+[2025-09-13 10:26:32] INFO  Log - Captured successfully: q3QoQ = -88.429
+[2025-09-13 10:26:33] INFO  Log - Captured successfully: q4QoQ = -2.5000
+[2025-09-13 10:26:33] INFO  Log - Comparison successful: q1QoQ = -37.000
+[2025-09-13 10:26:33] INFO  Log - Comparison successful: q2QoQ = -85.600
+[2025-09-13 10:26:33] INFO  Log - Comparison successful: q3QoQ = -88.429
+[2025-09-13 10:26:33] INFO  Log - Comparison successful: q4QoQ = -2.5000
+[2025-09-13 10:26:33] INFO  Log - Captured successfully: momApr = 100.00
+[2025-09-13 10:26:33] INFO  Log - Captured successfully: momMay = -47.500
+[2025-09-13 10:26:33] INFO  Log - Captured successfully: momJun = -56.000
+[2025-09-13 10:26:33] INFO  Log - Captured successfully: momJul = -77.000
+[2025-09-13 10:26:33] INFO  Log - Captured successfully: momAug = -84.000
+[2025-09-13 10:26:34] INFO  Log - Captured successfully: momSep = -90.000
+[2025-09-13 10:26:34] INFO  Log - Captured successfully: momOct = -91.333
+[2025-09-13 10:26:34] INFO  Log - Captured successfully: momNov = -86.500
+[2025-09-13 10:26:34] INFO  Log - Captured successfully: momDec = -430.00
+[2025-09-13 10:26:34] INFO  Log - Captured successfully: momJan = -80.667
+[2025-09-13 10:26:34] INFO  Log - Captured successfully: momFeb = -80.000
+[2025-09-13 10:26:34] INFO  Log - Captured successfully: momMar = -69.000
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momApr = 100.00
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momMay = -47.500
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momJun = -56.000
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momJul = -77.000
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momAug = -84.000
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momSep = -90.000
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momOct = -91.333
+[2025-09-13 10:26:34] INFO  Log - Comparison successful: momNov = -86.500
+[2025-09-13 10:26:34] ERROR Log - Comparison failed: momDec
+[2025-09-13 10:26:41] INFO  Log - Browser launched: Chrome
+[2025-09-13 10:26:42] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+[2025-09-13 10:26:42] INFO  Log - User on login page
+[2025-09-13 10:26:43] INFO  Log - Text entered successfully: ejagruti
+[2025-09-13 10:26:43] INFO  Log - Text entered successfully: Admin@123
+[2025-09-13 10:26:44] INFO  Log - Clicked successfully: login_page>>login_btn
+[2025-09-13 10:26:47] INFO  Log - Message verified successfully
+[2025-09-13 10:26:48] INFO  Log - Hovered successfully: calculator_page>>task_menu
+[2025-09-13 10:26:49] INFO  Log - Clicked successfully: calculator_page>>calculator_link
+[2025-09-13 10:26:49] INFO  Log - Page heading verified: COMPOUND INTEREST CALCUALTOR
+[2025-09-13 10:26:49] INFO  Log - Text entered successfully: 100
+[2025-09-13 10:26:49] INFO  Log - Text entered successfully: 12
+[2025-09-13 10:26:50] INFO  Log - Text entered successfully: 1
+[2025-09-13 10:26:50] INFO  Log - Clicked successfully: calculator_page>>calculate_btn
+[2025-09-13 10:27:29] INFO  Log - Captured successfully: interestAmount = 1.12
+[2025-09-13 10:27:30] INFO  Log - Captured successfully: totalAmount = 101.12
+[2025-09-13 10:27:30] ERROR Log - Comparison failed: interestAmount
+[2025-09-13 10:27:38] INFO  Log - Browser launched: Chrome
+[2025-09-13 10:27:40] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+[2025-09-13 10:27:40] INFO  Log - User on login page
+[2025-09-13 10:27:41] INFO  Log - Text entered successfully: ejagruti
+[2025-09-13 10:27:41] INFO  Log - Text entered successfully: Admin@123
+[2025-09-13 10:27:42] INFO  Log - Clicked successfully: login_page>>login_btn
+[2025-09-13 10:27:43] INFO  Log - Message verified successfully
+[2025-09-13 10:27:47] INFO  Log - Browser launched: Chrome
+[2025-09-13 10:27:49] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+[2025-09-13 10:27:49] INFO  Log - User on login page
+[2025-09-13 10:27:49] INFO  Log - Text entered successfully: admin
+[2025-09-13 10:27:50] INFO  Log - Text entered successfully: admin
+[2025-09-13 10:27:50] INFO  Log - Clicked successfully: login_page>>login_btn
+[2025-09-13 10:27:51] INFO  Log - Message verified successfully
+[2025-09-13 10:27:57] INFO  Log - Browser launched: Chrome
+[2025-09-13 10:27:59] INFO  Log - URL launched: http://127.0.0.1:5000/ejagruti/tariefdeal/ui/login
+[2025-09-13 10:27:59] INFO  Log - User on login page
+[2025-09-13 10:28:00] INFO  Log - Clicked successfully: login_page>>login_btn
+[2025-09-13 10:28:00] INFO  Log - Message verified successfully

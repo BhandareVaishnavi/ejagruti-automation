@@ -1,14 +1,14 @@
 -------------------------------------------------------------------------------
 Test set: ejagruti.pfl.TestRunner
 -------------------------------------------------------------------------------
-Tests run: 5, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 107.7 s <<< FAILURE! -- in ejagruti.pfl.TestRunner
-Business Revenue Plan functionality.Verify Business Plan revenue calculation And analytics with displayed values -- Time elapsed: 25.34 s <<< FAILURE!
+Tests run: 5, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 128.7 s <<< FAILURE! -- in ejagruti.pfl.TestRunner
+Business Revenue Plan functionality.Verify Business Plan revenue calculation And analytics with displayed values -- Time elapsed: 31.82 s <<< FAILURE!
 java.lang.AssertionError: <br>Expected: -86.000<br>Found: -430.00
 	at ejagruti.gfl.SeleniumOperations.compareCapturedValue(SeleniumOperations.java:274)
 	at ejagruti.pfl.background.compareCapturedValue(background.java:60)
 	at ✽.the displayed variable "momDec" should be equal to "-86.000"(file:///C:/Users/Admin/.jenkins/workspace/ejagruti/src/test/resources/BUSINESS_LOGIC/CUCUMBER_SUITES/BusinessPlan.feature:104)
 
-Compound Interest Rate Calculator functionality.Verify Compound Interest Rate Calculator with static inputs -- Time elapsed: 39.77 s <<< FAILURE!
+Compound Interest Rate Calculator functionality.Verify Compound Interest Rate Calculator with static inputs -- Time elapsed: 55.55 s <<< FAILURE!
 java.lang.AssertionError: <br>Expected: 120<br>Found: 1.12
 	at ejagruti.gfl.SeleniumOperations.compareCapturedValue(SeleniumOperations.java:274)
 	at ejagruti.pfl.background.compareCapturedValue(background.java:60)
